@@ -1,0 +1,18 @@
+/* Landing page hero with a background video (see components/landing/HeroVideo.jsx). */
+.hero-video { min-height: 560px; display: flex; align-items: center; }
+.hero-media { position: absolute; inset: 0; z-index: 0; }
+.hero-media video,
+.hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Blue background: the clip is shot on black, so a brand-blue layer in
+   "screen" blend mode turns the black into blue while the bright water stays
+   white. A second gradient darkens the text side so white text stays
+   readable (WCAG AA). */
+.hero-media-tint { position: absolute; inset: 0; background: linear-gradient(120deg, #0a4b8c 0%, #0b6eb4 60%, #1592c9 100%); mix-blend-mode: screen; }
+.hero-media-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(100deg, rgba(8, 53, 99, 0.85) 0%, rgba(8, 53, 99, 0.6) 45%, rgba(8, 53, 99, 0.1) 100%);
+}
+@media (max-width: 991.98px) {
+  .hero-video { min-height: 0; }
+  .hero-media-overlay { background: rgba(8, 53, 99, 0.7); }
+}

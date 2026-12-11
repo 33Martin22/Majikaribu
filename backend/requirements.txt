@@ -1,0 +1,13 @@
+# MajiKaribu API: install with  pip install -r requirements.txt
+Django==5.2.20
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+drf-spectacular==0.30.0
+drf-spectacular-sidecar==2026.10.1  # Swagger UI files served by Django (works offline)
+django-cors-headers==4.9.0
+django-environ==0.14.0
+django-filter==26.2
+psycopg[binary]==3.3.10
+requests==2.34.2
+whitenoise==6.12.0
+gunicorn==23.0.0  # used by the live server (Render/Railway); not needed on Windows

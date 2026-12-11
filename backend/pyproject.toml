@@ -1,0 +1,8 @@
+# Code style settings for `ruff` (optional: pip install ruff, then `ruff check .` and `ruff format .`)
+[tool.ruff]
+line-length = 120
+extend-exclude = ["*/migrations/*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]  # long data lines are fine; `ruff format` wraps code
